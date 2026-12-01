@@ -1,0 +1,3782 @@
+{
+ "schema_version": "2.0",
+ "profile_id": "english",
+ "profile_version": "1.0.0",
+ "graph_class": "claims",
+ "provenance_summary": {
+  "inference": 216
+ },
+ "nodes": [
+  {
+   "id": "doc",
+   "kind": "document",
+   "label": "source.txt (10 sentences)",
+   "loc": {
+    "file": "source.txt",
+    "line": 1
+   },
+   "tier": "core",
+   "defines": [],
+   "refs": [],
+   "attrs": {}
+  },
+  {
+   "id": "s1",
+   "kind": "sentence",
+   "label": "S1",
+   "loc": {
+    "file": "source.txt",
+    "line": 1
+   },
+   "tier": "core",
+   "defines": [],
+   "refs": [],
+   "attrs": {}
+  },
+  {
+   "id": "s1:v8",
+   "kind": "predicate",
+   "label": "brought",
+   "loc": {
+    "file": "source.txt",
+    "line": 1
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "bring",
+    "negated": false
+   }
+  },
+  {
+   "id": "s1:v18",
+   "kind": "predicate",
+   "label": "conceived",
+   "loc": {
+    "file": "source.txt",
+    "line": 1
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "conceive",
+    "negated": false
+   }
+  },
+  {
+   "id": "s1:v23",
+   "kind": "predicate",
+   "label": "dedicated",
+   "loc": {
+    "file": "source.txt",
+    "line": 1
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "dedicate",
+    "negated": false
+   }
+  },
+  {
+   "id": "s1:v31",
+   "kind": "predicate",
+   "label": "created",
+   "loc": {
+    "file": "source.txt",
+    "line": 1
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "create",
+    "negated": false
+   }
+  },
+  {
+   "id": "s1:e0",
+   "kind": "entity",
+   "label": "Four score",
+   "loc": {
+    "file": "source.txt",
+    "line": 1
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "score",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s1:e1",
+   "kind": "entity",
+   "label": "our fathers",
+   "loc": {
+    "file": "source.txt",
+    "line": 1
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "fathers",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s1:e2",
+   "kind": "entity",
+   "label": "this continent",
+   "loc": {
+    "file": "source.txt",
+    "line": 1
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "continent",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s1:e3",
+   "kind": "entity",
+   "label": "Liberty",
+   "loc": {
+    "file": "source.txt",
+    "line": 1
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "Liberty",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s1:e4",
+   "kind": "entity",
+   "label": "the proposition",
+   "loc": {
+    "file": "source.txt",
+    "line": 1
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "proposition",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s1:e5",
+   "kind": "entity",
+   "label": "all men",
+   "loc": {
+    "file": "source.txt",
+    "line": 1
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "men",
+    "root_dep": "nsubjpass"
+   }
+  },
+  {
+   "id": "s2",
+   "kind": "sentence",
+   "label": "S2",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "core",
+   "defines": [],
+   "refs": [],
+   "attrs": {}
+  },
+  {
+   "id": "s2:v3",
+   "kind": "predicate",
+   "label": "engaged",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "engage",
+    "negated": false
+   }
+  },
+  {
+   "id": "s2:v10",
+   "kind": "predicate",
+   "label": "testing",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "test",
+    "negated": false
+   }
+  },
+  {
+   "id": "s2:v19",
+   "kind": "predicate",
+   "label": "conceived",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "conceive",
+    "negated": false
+   }
+  },
+  {
+   "id": "s2:v26",
+   "kind": "predicate",
+   "label": "endure",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "endure",
+    "negated": false
+   }
+  },
+  {
+   "id": "s2:e0",
+   "kind": "entity",
+   "label": "we",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "we",
+    "root_dep": "nsubjpass"
+   }
+  },
+  {
+   "id": "s2:e1",
+   "kind": "entity",
+   "label": "a great civil war",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "war",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s2:e2",
+   "kind": "entity",
+   "label": "that nation",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "nation",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s2:e3",
+   "kind": "entity",
+   "label": "any nation",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "nation",
+    "root_dep": "conj"
+   }
+  },
+  {
+   "id": "s3",
+   "kind": "sentence",
+   "label": "S3",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "core",
+   "defines": [],
+   "refs": [],
+   "attrs": {}
+  },
+  {
+   "id": "s3:v2",
+   "kind": "predicate",
+   "label": "met",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "meet",
+    "negated": false
+   }
+  },
+  {
+   "id": "s3:e0",
+   "kind": "entity",
+   "label": "We",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "We",
+    "root_dep": "nsubjpass"
+   }
+  },
+  {
+   "id": "s3:e1",
+   "kind": "entity",
+   "label": "a great battle-field",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "field",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s3:e2",
+   "kind": "entity",
+   "label": "that war",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "war",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s4",
+   "kind": "sentence",
+   "label": "S4",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "core",
+   "defines": [],
+   "refs": [],
+   "attrs": {}
+  },
+  {
+   "id": "s4:v2",
+   "kind": "predicate",
+   "label": "come",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "come",
+    "negated": false
+   }
+  },
+  {
+   "id": "s4:v4",
+   "kind": "predicate",
+   "label": "dedicate",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "dedicate",
+    "negated": false
+   }
+  },
+  {
+   "id": "s4:v20",
+   "kind": "predicate",
+   "label": "gave",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "give",
+    "negated": false
+   }
+  },
+  {
+   "id": "s4:v27",
+   "kind": "predicate",
+   "label": "live",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "live",
+    "negated": false
+   }
+  },
+  {
+   "id": "s4:e0",
+   "kind": "entity",
+   "label": "We",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "We",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s4:e1",
+   "kind": "entity",
+   "label": "a portion",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "portion",
+    "root_dep": "dobj"
+   }
+  },
+  {
+   "id": "s4:e2",
+   "kind": "entity",
+   "label": "that field",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "field",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s4:e3",
+   "kind": "entity",
+   "label": "a final resting place",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "place",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s4:e4",
+   "kind": "entity",
+   "label": "those",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "those",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s4:e5",
+   "kind": "entity",
+   "label": "who",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "who",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s4:e6",
+   "kind": "entity",
+   "label": "their lives",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "lives",
+    "root_dep": "dobj"
+   }
+  },
+  {
+   "id": "s4:e7",
+   "kind": "entity",
+   "label": "that nation",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "nation",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s5",
+   "kind": "sentence",
+   "label": "S5",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "core",
+   "defines": [],
+   "refs": [],
+   "attrs": {}
+  },
+  {
+   "id": "s5:v1",
+   "kind": "predicate",
+   "label": "is",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "be",
+    "negated": false
+   }
+  },
+  {
+   "id": "s5:v9",
+   "kind": "predicate",
+   "label": "do",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "do",
+    "negated": false
+   }
+  },
+  {
+   "id": "s5:e0",
+   "kind": "entity",
+   "label": "It",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "It",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s5:e1",
+   "kind": "entity",
+   "label": "we",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "we",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s5:e2",
+   "kind": "entity",
+   "label": "this",
+   "loc": {
+    "file": "source.txt",
+    "line": 3
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "this",
+    "root_dep": "dobj"
+   }
+  },
+  {
+   "id": "s6",
+   "kind": "sentence",
+   "label": "S6",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "core",
+   "defines": [],
+   "refs": [],
+   "attrs": {}
+  },
+  {
+   "id": "s6:v10",
+   "kind": "predicate",
+   "label": "dedicate (negated)",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "dedicate",
+    "negated": true
+   }
+  },
+  {
+   "id": "s6:v15",
+   "kind": "predicate",
+   "label": "consecrate (negated)",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "consecrate",
+    "negated": true
+   }
+  },
+  {
+   "id": "s6:v20",
+   "kind": "predicate",
+   "label": "hallow (negated)",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "hallow",
+    "negated": true
+   }
+  },
+  {
+   "id": "s6:e0",
+   "kind": "entity",
+   "label": "a larger sense",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "sense",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s6:e1",
+   "kind": "entity",
+   "label": "we",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "we",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s6:e2",
+   "kind": "entity",
+   "label": "we",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "we",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s6:e3",
+   "kind": "entity",
+   "label": "we",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "we",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s6:e4",
+   "kind": "entity",
+   "label": "this ground",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "ground",
+    "root_dep": "dobj"
+   }
+  },
+  {
+   "id": "s7",
+   "kind": "sentence",
+   "label": "S7",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "core",
+   "defines": [],
+   "refs": [],
+   "attrs": {}
+  },
+  {
+   "id": "s7:v9",
+   "kind": "predicate",
+   "label": "struggled",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "struggle",
+    "negated": false
+   }
+  },
+  {
+   "id": "s7:v13",
+   "kind": "predicate",
+   "label": "consecrated",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "consecrate",
+    "negated": false
+   }
+  },
+  {
+   "id": "s7:v22",
+   "kind": "predicate",
+   "label": "add",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "add",
+    "negated": false
+   }
+  },
+  {
+   "id": "s7:v24",
+   "kind": "predicate",
+   "label": "detract",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "detract",
+    "negated": false
+   }
+  },
+  {
+   "id": "s7:e0",
+   "kind": "entity",
+   "label": "The brave men",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "men",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s7:e1",
+   "kind": "entity",
+   "label": "who",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "who",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s7:e2",
+   "kind": "entity",
+   "label": "it",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "it",
+    "root_dep": "dobj"
+   }
+  },
+  {
+   "id": "s7:e3",
+   "kind": "entity",
+   "label": "our poor power",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "power",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s8",
+   "kind": "sentence",
+   "label": "S8",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "core",
+   "defines": [],
+   "refs": [],
+   "attrs": {}
+  },
+  {
+   "id": "s8:v4",
+   "kind": "predicate",
+   "label": "note",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "note",
+    "negated": false
+   }
+  },
+  {
+   "id": "s8:v8",
+   "kind": "predicate",
+   "label": "remember",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "remember",
+    "negated": false
+   }
+  },
+  {
+   "id": "s8:v11",
+   "kind": "predicate",
+   "label": "say",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "say",
+    "negated": false
+   }
+  },
+  {
+   "id": "s8:v18",
+   "kind": "predicate",
+   "label": "forget (negated)",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "forget",
+    "negated": true
+   }
+  },
+  {
+   "id": "s8:v21",
+   "kind": "predicate",
+   "label": "did",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "do",
+    "negated": false
+   }
+  },
+  {
+   "id": "s8:e0",
+   "kind": "entity",
+   "label": "The world",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "world",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s8:e1",
+   "kind": "entity",
+   "label": "what",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "what",
+    "root_dep": "dobj"
+   }
+  },
+  {
+   "id": "s8:e2",
+   "kind": "entity",
+   "label": "we",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "we",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s8:e3",
+   "kind": "entity",
+   "label": "it",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "it",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s8:e4",
+   "kind": "entity",
+   "label": "what",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "what",
+    "root_dep": "dobj"
+   }
+  },
+  {
+   "id": "s8:e5",
+   "kind": "entity",
+   "label": "they",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "they",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s9",
+   "kind": "sentence",
+   "label": "S9",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "core",
+   "defines": [],
+   "refs": [],
+   "attrs": {}
+  },
+  {
+   "id": "s9:v1",
+   "kind": "predicate",
+   "label": "is",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "be",
+    "negated": false
+   }
+  },
+  {
+   "id": "s9:v11",
+   "kind": "predicate",
+   "label": "dedicated",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "dedicate",
+    "negated": false
+   }
+  },
+  {
+   "id": "s9:v20",
+   "kind": "predicate",
+   "label": "fought",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "fight",
+    "negated": false
+   }
+  },
+  {
+   "id": "s9:v22",
+   "kind": "predicate",
+   "label": "have",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "have",
+    "negated": false
+   }
+  },
+  {
+   "id": "s9:e0",
+   "kind": "entity",
+   "label": "It",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "It",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s9:e1",
+   "kind": "entity",
+   "label": "us",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "us",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s9:e2",
+   "kind": "entity",
+   "label": "the living",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "living",
+    "root_dep": "attr"
+   }
+  },
+  {
+   "id": "s9:e3",
+   "kind": "entity",
+   "label": "the unfinished work",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "work",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s9:e4",
+   "kind": "entity",
+   "label": "which",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "which",
+    "root_dep": "dobj"
+   }
+  },
+  {
+   "id": "s9:e5",
+   "kind": "entity",
+   "label": "they",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "they",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s9:e6",
+   "kind": "entity",
+   "label": "who",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "who",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s10",
+   "kind": "sentence",
+   "label": "S10",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "core",
+   "defines": [],
+   "refs": [],
+   "attrs": {}
+  },
+  {
+   "id": "s10:v1",
+   "kind": "predicate",
+   "label": "is",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "be",
+    "negated": false
+   }
+  },
+  {
+   "id": "s10:v6",
+   "kind": "predicate",
+   "label": "be",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "be",
+    "negated": false
+   }
+  },
+  {
+   "id": "s10:v8",
+   "kind": "predicate",
+   "label": "dedicated",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "dedicate",
+    "negated": false
+   }
+  },
+  {
+   "id": "s10:v13",
+   "kind": "predicate",
+   "label": "remaining",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "remain",
+    "negated": false
+   }
+  },
+  {
+   "id": "s10:v20",
+   "kind": "predicate",
+   "label": "honored",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "honor",
+    "negated": false
+   }
+  },
+  {
+   "id": "s10:v23",
+   "kind": "predicate",
+   "label": "take",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "take",
+    "negated": false
+   }
+  },
+  {
+   "id": "s10:v24",
+   "kind": "predicate",
+   "label": "increased",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "increase",
+    "negated": false
+   }
+  },
+  {
+   "id": "s10:v32",
+   "kind": "predicate",
+   "label": "gave",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "give",
+    "negated": false
+   }
+  },
+  {
+   "id": "s10:v44",
+   "kind": "predicate",
+   "label": "resolve",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "resolve",
+    "negated": false
+   }
+  },
+  {
+   "id": "s10:v51",
+   "kind": "predicate",
+   "label": "died (negated)",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "die",
+    "negated": true
+   }
+  },
+  {
+   "id": "s10:v63",
+   "kind": "predicate",
+   "label": "have",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "have",
+    "negated": false
+   }
+  },
+  {
+   "id": "s10:v87",
+   "kind": "predicate",
+   "label": "perish (negated)",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "verb": "perish",
+    "negated": true
+   }
+  },
+  {
+   "id": "s10:e0",
+   "kind": "entity",
+   "label": "It",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "It",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s10:e1",
+   "kind": "entity",
+   "label": "us",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "us",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s10:e2",
+   "kind": "entity",
+   "label": "the great task",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "task",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s10:e3",
+   "kind": "entity",
+   "label": "us",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "us",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s10:e4",
+   "kind": "entity",
+   "label": "we",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "we",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s10:e5",
+   "kind": "entity",
+   "label": "increased devotion",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "devotion",
+    "root_dep": "dobj"
+   }
+  },
+  {
+   "id": "s10:e6",
+   "kind": "entity",
+   "label": "that cause",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "cause",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s10:e7",
+   "kind": "entity",
+   "label": "which",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "which",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s10:e8",
+   "kind": "entity",
+   "label": "they",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "they",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s10:e9",
+   "kind": "entity",
+   "label": "the last full measure",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "measure",
+    "root_dep": "dobj"
+   }
+  },
+  {
+   "id": "s10:e10",
+   "kind": "entity",
+   "label": "devotion",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "devotion",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s10:e11",
+   "kind": "entity",
+   "label": "we",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "we",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s10:e12",
+   "kind": "entity",
+   "label": "these dead",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "dead",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s10:e13",
+   "kind": "entity",
+   "label": "this nation",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "nation",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s10:e14",
+   "kind": "entity",
+   "label": "God",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "God",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s10:e15",
+   "kind": "entity",
+   "label": "a new birth",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "birth",
+    "root_dep": "dobj"
+   }
+  },
+  {
+   "id": "s10:e16",
+   "kind": "entity",
+   "label": "freedom",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "freedom",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s10:e17",
+   "kind": "entity",
+   "label": "that government",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "government",
+    "root_dep": "nsubj"
+   }
+  },
+  {
+   "id": "s10:e18",
+   "kind": "entity",
+   "label": "the people",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "people",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s10:e19",
+   "kind": "entity",
+   "label": "the people",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "people",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s10:e20",
+   "kind": "entity",
+   "label": "the people",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "people",
+    "root_dep": "pobj"
+   }
+  },
+  {
+   "id": "s10:e21",
+   "kind": "entity",
+   "label": "the earth",
+   "loc": {
+    "file": "source.txt",
+    "line": 5
+   },
+   "tier": "optional",
+   "defines": [],
+   "refs": [],
+   "attrs": {
+    "chunk_root": "earth",
+    "root_dep": "pobj"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "from": "doc",
+   "to": "s1",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s1",
+   "to": "s1:v8",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s1",
+   "to": "s1:v18",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s1",
+   "to": "s1:v23",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s1",
+   "to": "s1:v31",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s1",
+   "to": "s1:e0",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s1",
+   "to": "s1:e1",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s1",
+   "to": "s1:e2",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s1",
+   "to": "s1:e3",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s1",
+   "to": "s1:e4",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s1",
+   "to": "s1:e5",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "doc",
+   "to": "s2",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s2",
+   "to": "s2:v3",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s2",
+   "to": "s2:v10",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s2",
+   "to": "s2:v19",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s2",
+   "to": "s2:v26",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s2",
+   "to": "s2:e0",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s2",
+   "to": "s2:e1",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s2",
+   "to": "s2:e2",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s2",
+   "to": "s2:e3",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "doc",
+   "to": "s3",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s3",
+   "to": "s3:v2",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s3",
+   "to": "s3:e0",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s3",
+   "to": "s3:e1",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s3",
+   "to": "s3:e2",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "doc",
+   "to": "s4",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s4",
+   "to": "s4:v2",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s4",
+   "to": "s4:v4",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s4",
+   "to": "s4:v20",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s4",
+   "to": "s4:v27",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s4",
+   "to": "s4:e0",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s4",
+   "to": "s4:e1",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s4",
+   "to": "s4:e2",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s4",
+   "to": "s4:e3",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s4",
+   "to": "s4:e4",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s4",
+   "to": "s4:e5",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s4",
+   "to": "s4:e6",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s4",
+   "to": "s4:e7",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "doc",
+   "to": "s5",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s5",
+   "to": "s5:v1",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s5",
+   "to": "s5:v9",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s5",
+   "to": "s5:e0",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s5",
+   "to": "s5:e1",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s5",
+   "to": "s5:e2",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "doc",
+   "to": "s6",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s6",
+   "to": "s6:v10",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s6",
+   "to": "s6:v15",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s6",
+   "to": "s6:v20",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s6",
+   "to": "s6:e0",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s6",
+   "to": "s6:e1",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s6",
+   "to": "s6:e2",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s6",
+   "to": "s6:e3",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s6",
+   "to": "s6:e4",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "doc",
+   "to": "s7",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s7",
+   "to": "s7:v9",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s7",
+   "to": "s7:v13",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s7",
+   "to": "s7:v22",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s7",
+   "to": "s7:v24",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s7",
+   "to": "s7:e0",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s7",
+   "to": "s7:e1",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s7",
+   "to": "s7:e2",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s7",
+   "to": "s7:e3",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "doc",
+   "to": "s8",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s8",
+   "to": "s8:v4",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s8",
+   "to": "s8:v8",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s8",
+   "to": "s8:v11",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s8",
+   "to": "s8:v18",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s8",
+   "to": "s8:v21",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s8",
+   "to": "s8:e0",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s8",
+   "to": "s8:e1",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s8",
+   "to": "s8:e2",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s8",
+   "to": "s8:e3",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s8",
+   "to": "s8:e4",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s8",
+   "to": "s8:e5",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "doc",
+   "to": "s9",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s9",
+   "to": "s9:v1",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s9",
+   "to": "s9:v11",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s9",
+   "to": "s9:v20",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s9",
+   "to": "s9:v22",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s9",
+   "to": "s9:e0",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s9",
+   "to": "s9:e1",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s9",
+   "to": "s9:e2",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s9",
+   "to": "s9:e3",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s9",
+   "to": "s9:e4",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s9",
+   "to": "s9:e5",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s9",
+   "to": "s9:e6",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "doc",
+   "to": "s10",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:v1",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:v6",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:v8",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:v13",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:v20",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:v23",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:v24",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:v32",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:v44",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:v51",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:v63",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:v87",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e0",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e1",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e2",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e3",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e4",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e5",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e6",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e7",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e8",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e9",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e10",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e11",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e12",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e13",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e14",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e15",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e16",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e17",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e18",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e19",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e20",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s10",
+   "to": "s10:e21",
+   "kind": "contains",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0"
+   }
+  },
+  {
+   "from": "s1:e0",
+   "to": "s1:v8",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s1:e1",
+   "to": "s1:v8",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s1:e2",
+   "to": "s1:v8",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "on"
+   }
+  },
+  {
+   "from": "s1:e3",
+   "to": "s1:v18",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "in"
+   }
+  },
+  {
+   "from": "s1:e4",
+   "to": "s1:v23",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "to"
+   }
+  },
+  {
+   "from": "s1:e5",
+   "to": "s1:v31",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubjpass"
+   }
+  },
+  {
+   "from": "s1:v23",
+   "to": "s1:v8",
+   "kind": "coordinated-with",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "conj"
+   }
+  },
+  {
+   "from": "s1:v31",
+   "to": "s1:e4",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "acl"
+   }
+  },
+  {
+   "from": "s2:e0",
+   "to": "s2:v3",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubjpass"
+   }
+  },
+  {
+   "from": "s2:e1",
+   "to": "s2:v3",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "in"
+   }
+  },
+  {
+   "from": "s2:e2",
+   "to": "s2:v19",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s2:e3",
+   "to": "s2:e2",
+   "kind": "coordinated-with",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "conj"
+   }
+  },
+  {
+   "from": "s2:v10",
+   "to": "s2:v3",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "advcl"
+   }
+  },
+  {
+   "from": "s2:v19",
+   "to": "s2:v10",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "ccomp"
+   }
+  },
+  {
+   "from": "s2:v26",
+   "to": "s2:v10",
+   "kind": "coordinated-with",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "conj"
+   }
+  },
+  {
+   "from": "s3:e0",
+   "to": "s3:v2",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubjpass"
+   }
+  },
+  {
+   "from": "s3:e1",
+   "to": "s3:v2",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "on"
+   }
+  },
+  {
+   "from": "s3:e2",
+   "to": "s3:e1",
+   "kind": "modifier-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "of"
+   }
+  },
+  {
+   "from": "s4:e0",
+   "to": "s4:v2",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s4:e1",
+   "to": "s4:v4",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "dobj"
+   }
+  },
+  {
+   "from": "s4:e2",
+   "to": "s4:e1",
+   "kind": "modifier-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "of"
+   }
+  },
+  {
+   "from": "s4:e3",
+   "to": "s4:v4",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "as"
+   }
+  },
+  {
+   "from": "s4:e4",
+   "to": "s4:e3",
+   "kind": "modifier-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "for"
+   }
+  },
+  {
+   "from": "s4:e5",
+   "to": "s4:v20",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s4:e6",
+   "to": "s4:v20",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "dobj"
+   }
+  },
+  {
+   "from": "s4:e7",
+   "to": "s4:v27",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s4:v4",
+   "to": "s4:v2",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "advcl"
+   }
+  },
+  {
+   "from": "s4:v20",
+   "to": "s4:e4",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "relcl"
+   }
+  },
+  {
+   "from": "s4:v27",
+   "to": "s4:e4",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "acl"
+   }
+  },
+  {
+   "from": "s5:e0",
+   "to": "s5:v1",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s5:e1",
+   "to": "s5:v9",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s5:e2",
+   "to": "s5:v9",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "dobj"
+   }
+  },
+  {
+   "from": "s5:v9",
+   "to": "s5:v1",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "ccomp"
+   }
+  },
+  {
+   "from": "s6:e0",
+   "to": "s6:v10",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "in"
+   }
+  },
+  {
+   "from": "s6:e1",
+   "to": "s6:v10",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s6:e2",
+   "to": "s6:v15",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s6:e3",
+   "to": "s6:v20",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s6:e4",
+   "to": "s6:v15",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "dobj"
+   }
+  },
+  {
+   "from": "s6:v10",
+   "to": "s6:v15",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "ccomp"
+   }
+  },
+  {
+   "from": "s6:v20",
+   "to": "s6:v15",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "parataxis"
+   }
+  },
+  {
+   "from": "s7:e0",
+   "to": "s7:v13",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s7:e1",
+   "to": "s7:v9",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s7:e2",
+   "to": "s7:v13",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "dobj"
+   }
+  },
+  {
+   "from": "s7:e3",
+   "to": "s7:v13",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "above"
+   }
+  },
+  {
+   "from": "s7:v9",
+   "to": "s7:e0",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "relcl"
+   }
+  },
+  {
+   "from": "s7:v22",
+   "to": "s7:e3",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "acl"
+   }
+  },
+  {
+   "from": "s7:v24",
+   "to": "s7:v22",
+   "kind": "coordinated-with",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "conj"
+   }
+  },
+  {
+   "from": "s8:e0",
+   "to": "s8:v4",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s8:e1",
+   "to": "s8:v11",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "dobj"
+   }
+  },
+  {
+   "from": "s8:e2",
+   "to": "s8:v11",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s8:e3",
+   "to": "s8:v18",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s8:e4",
+   "to": "s8:v21",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "dobj"
+   }
+  },
+  {
+   "from": "s8:e5",
+   "to": "s8:v21",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s8:v8",
+   "to": "s8:v4",
+   "kind": "coordinated-with",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "conj"
+   }
+  },
+  {
+   "from": "s8:v11",
+   "to": "s8:v8",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "ccomp"
+   }
+  },
+  {
+   "from": "s8:v18",
+   "to": "s8:v8",
+   "kind": "coordinated-with",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "conj"
+   }
+  },
+  {
+   "from": "s8:v21",
+   "to": "s8:v18",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "ccomp"
+   }
+  },
+  {
+   "from": "s9:e0",
+   "to": "s9:v1",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s9:e1",
+   "to": "s9:v1",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "for"
+   }
+  },
+  {
+   "from": "s9:e2",
+   "to": "s9:v1",
+   "kind": "complement-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "attr"
+   }
+  },
+  {
+   "from": "s9:e3",
+   "to": "s9:v11",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "to"
+   }
+  },
+  {
+   "from": "s9:e4",
+   "to": "s9:v22",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "dobj"
+   }
+  },
+  {
+   "from": "s9:e5",
+   "to": "s9:v22",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s9:e6",
+   "to": "s9:v20",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s9:v11",
+   "to": "s9:e2",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "relcl"
+   }
+  },
+  {
+   "from": "s9:v20",
+   "to": "s9:e5",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "relcl"
+   }
+  },
+  {
+   "from": "s10:e0",
+   "to": "s10:v1",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s10:e1",
+   "to": "s10:v6",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s10:e2",
+   "to": "s10:v8",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "to"
+   }
+  },
+  {
+   "from": "s10:e3",
+   "to": "s10:v13",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "before"
+   }
+  },
+  {
+   "from": "s10:e4",
+   "to": "s10:v23",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s10:e5",
+   "to": "s10:v23",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "dobj"
+   }
+  },
+  {
+   "from": "s10:e6",
+   "to": "s10:e5",
+   "kind": "modifier-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "to"
+   }
+  },
+  {
+   "from": "s10:e7",
+   "to": "s10:v32",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "for"
+   }
+  },
+  {
+   "from": "s10:e8",
+   "to": "s10:v32",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s10:e9",
+   "to": "s10:v32",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "dobj"
+   }
+  },
+  {
+   "from": "s10:e10",
+   "to": "s10:e9",
+   "kind": "modifier-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "of"
+   }
+  },
+  {
+   "from": "s10:e11",
+   "to": "s10:v44",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s10:e12",
+   "to": "s10:v51",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s10:e13",
+   "to": "s10:v63",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s10:e14",
+   "to": "s10:v63",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "under"
+   }
+  },
+  {
+   "from": "s10:e15",
+   "to": "s10:v63",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "dobj"
+   }
+  },
+  {
+   "from": "s10:e16",
+   "to": "s10:e15",
+   "kind": "modifier-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "of"
+   }
+  },
+  {
+   "from": "s10:e17",
+   "to": "s10:v87",
+   "kind": "subject-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "nsubj"
+   }
+  },
+  {
+   "from": "s10:e18",
+   "to": "s10:e17",
+   "kind": "modifier-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "of"
+   }
+  },
+  {
+   "from": "s10:e19",
+   "to": "s10:e17",
+   "kind": "modifier-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "by"
+   }
+  },
+  {
+   "from": "s10:e20",
+   "to": "s10:e17",
+   "kind": "modifier-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "for"
+   }
+  },
+  {
+   "from": "s10:e21",
+   "to": "s10:v87",
+   "kind": "object-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "pobj",
+    "via": "from"
+   }
+  },
+  {
+   "from": "s10:v1",
+   "to": "s10:v63",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "ccomp"
+   }
+  },
+  {
+   "from": "s10:v6",
+   "to": "s10:v1",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "advcl"
+   }
+  },
+  {
+   "from": "s10:v13",
+   "to": "s10:e2",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "acl"
+   }
+  },
+  {
+   "from": "s10:v23",
+   "to": "s10:v1",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "ccomp"
+   }
+  },
+  {
+   "from": "s10:v32",
+   "to": "s10:e6",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "relcl"
+   }
+  },
+  {
+   "from": "s10:v51",
+   "to": "s10:v44",
+   "kind": "clause-of",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "ccomp"
+   }
+  },
+  {
+   "from": "s10:v87",
+   "to": "s10:v63",
+   "kind": "coordinated-with",
+   "attrs": {
+    "method": "spacy 3.8.18 / en_core_web_md 3.8.0",
+    "dep": "conj"
+   }
+  }
+ ],
+ "audit_head": "",
+ "audit_log": [],
+ "diagnostics": []
+}

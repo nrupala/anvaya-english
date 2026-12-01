@@ -31,6 +31,7 @@ The full audit — every flaw named, per-sentence scores — is the product's pu
 - `companion/` — the ingest companion: grammar edges only, and it refuses any parser but the pinned one.
 - `docs/` — the product documentation: the profile doc and the published accuracy statement.
 - `fixture/` — the known-answer fixture: the paragraph, the two-storey snapshot, and the derivation notes.
+- `demo/` — a public demonstration: the Gettysburg Address mapped end to end with the shipped tooling — source, snapshot, map, and the real query outputs.
 - `PROVENANCE.md` — the source commit, the file map, and the hash proof for every copied file.
 
 ## State
