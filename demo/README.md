@@ -24,6 +24,12 @@ The parser is the pinned one — spaCy 3.8.18 / en_core_web_md 3.8.0 —
 and the companion verified both versions at run time, as it is built
 to do.
 
+The map was re-rendered on 2026-12-02 with the CLI built from
+codetopo main at `d7e01651b11e689b26947fffb6c17043d904247f`, after
+the store profile-stamp fix landed (PR #177 — see the layout note
+below). The ingest, restore, stats and rank outputs are unchanged
+from the 2026-12-01 run: same snapshot, same graph, same numbers.
+
 ```sh
 cargo build --release -p codetopo-cli
 cd tools/english-ingest
@@ -34,7 +40,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 codetopo restore --snapshot address.snapshot.json --db demo.db --allow-unverified
 codetopo stats --db demo.db
 codetopo rank --db demo.db --by fan-in --limit 10
-codetopo render --db demo.db --layout force --svg map.svg
+codetopo render --db demo.db --scope structure --svg map.svg
 ```
 
 ## What the tools returned
@@ -82,31 +88,43 @@ single most-connected node in the Address is its predicate **have** —
 
 ## Reading the map
 
-The document sits at the hub; its ten sentences (S1–S10) ring it,
-each sentence's predicates (amber) and entities (green) placed
-around it by the force layout. The long fan at the lower right is
-S10 — the closing sentence holds 34 of the graph's 122 nodes
-(12 predicates, 22 entities), and the map shows it.
+The document sits at the top. Below it, one column per sentence —
+the clustered containment layout: each sentence's entities (green)
+and predicates (amber) are banded in that sentence's own column,
+in reading order down the column. The columns stand in node-id
+order (S1, S10, S2 … S9). One column runs far longer than the
+rest: S10, the closing sentence, holds 34 of the graph's 122 nodes
+(12 predicates, 22 entities) — the same centre of weight the
+fan-in table above reports, now visible as a column of boxes
+running down the page.
 
-## The layout note — a named limit, not hidden
+## The layout note — the named limit, fixed
 
 The english profile's preferred drawing is the clustered containment
-layout (each sentence's words banded under their sentence). At the
-Codetopo commit used here, that layout cannot be reached for a
-*restored* snapshot through any shipped surface: every render route
-loads graphs through `codetopo-store`, whose `load_graph` stamps the
-restored graph with the code profile
-(`crates/codetopo-store/src/lib.rs`), so the structure scope
-returns 0 nodes for an english graph. This is the store
-profile-stamp limit, named open since the profile shipped (PR #171).
-The default layered full-scope render of this graph is a single
-ribbon 26,116 × 62 px; the force layout (Fruchterman–Reingold,
-layout spec v2) is the presentable map the CLI produces, and it is
-what `map.svg` is. One repair was made to the drawing file and is
-recorded here: the force renderer emits a three-value `viewBox`;
-the shipped SVG completes it to the four values the same tag
-declares (`0 0 1000.000 1000.000`). No node, edge, or label was
-touched.
+layout (each sentence's words banded under their sentence), and it
+is what `map.svg` now is. It was not reachable when this demo first
+shipped on 2026-12-01: every render route loads graphs through
+`codetopo-store`, whose `load_graph` then stamped every restored
+graph with the code profile (`crates/codetopo-store/src/lib.rs`),
+so the structure scope returned 0 nodes for an english graph and
+the December map had to be the force layout instead. That was the
+store profile-stamp limit, named open since the profile shipped
+(PR #171).
+
+The fix landed as synthesis-loop cycle 3 — codetopo PR #177,
+merged 2026-12-02: the store now persists the graph's profile
+stamp (profile id, version, graph class) and restores it, and a
+stamp it cannot resolve is refused loudly rather than silently
+replaced. Restored through the store at the commit above, this
+snapshot renders in the structure scope at the full 122 nodes /
+216 edges (layout spec: width 10, height 36 — the document, ten
+sentence columns, and their words beneath them).
+
+No repair was made to this drawing file: the layered renderer
+emits a well-formed four-value `viewBox` (`0 0 2148 2022`),
+checked on the shipped file. The three-value `viewBox` defect
+recorded in the 2026-12-01 version of this page belonged to the
+force renderer; this map does not use it.
 
 ## Honesty block
 
